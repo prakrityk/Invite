@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umesh &amp; Pratibha — Wedding Invitation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Devanagari:wght@400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="locked">
+    <!-- Subtle ambient music toggle -->
+    <button
+      id="audioBtn"
+      class="audio-btn"
+      type="button"
+      aria-label="Toggle ambient wedding music"
+      aria-pressed="false"
+      title="Toggle gentle ambient chime"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M9 18V5l12-2v13"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+      </svg>
+    </button>
+
+    <!-- =======================================================
+         THEATRICAL OPENING: Sage Gatefold -> Pleated Curtains -> Fountain
+         ======================================================= -->
+    <div
+      id="openingStage"
+      class="opening-stage"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Wedding invitation cover"
+    >
+      <div class="stage-frame">
+        <!-- Back layer: Palace courtyard fountain -->
+        <div class="fountain-layer" aria-hidden="true">
+          <img src="assets/courtyard_fountain.jpg" alt="" />
+        </div>
+
+        <!-- Middle layer: Soft blush-peach pleated curtains -->
+        <div class="curtain-layer" aria-hidden="true">
+          <div class="curtain-panel curtain-left">
+            <span class="curtain-rosette"></span>
+            <span class="curtain-tassel"></span>
+          </div>
+          <div class="curtain-panel curtain-right">
+            <span class="curtain-rosette"></span>
+            <span class="curtain-tassel"></span>
+          </div>
+        </div>
+
+        <!-- Top layer: Sage embossed double doors -->
+        <div class="gatefold-layer">
+          <div class="door-panel door-left">
+            <img class="door-art" src="assets/cover_sage_panel.jpg" alt="" />
+            <span class="door-seam"></span>
+            <div class="plaque-half" aria-hidden="true">
+              <svg
+                class="plaque-svg"
+                viewBox="0 0 236 292"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="plaqueGradL" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fbf3f5" />
+                    <stop offset="100%" stop-color="#f2e1e4" />
+                  </linearGradient>
+                  <linearGradient id="rgBorderL" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#e8b79e" />
+                    <stop offset="50%" stop-color="#c98566" />
+                    <stop offset="100%" stop-color="#e3a98d" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M118 8 C128 8, 138 22, 152 24 C170 27, 178 46, 194 52 C209 58, 211 76, 208 92 C205 110, 218 124, 226 146 C218 168, 205 182, 208 200 C211 216, 209 234, 194 240 C178 246, 170 265, 152 268 C138 270, 128 284, 118 284 C108 284, 98 270, 84 268 C66 265, 58 246, 42 240 C27 234, 25 216, 28 200 C31 182, 18 168, 10 146 C18 124, 31 110, 28 92 C25 76, 27 58, 42 52 C58 46, 66 27, 84 24 C98 22, 108 8, 118 8 Z"
+                  fill="url(#plaqueGradL)"
+                  stroke="url(#rgBorderL)"
+                  stroke-width="2.6"
+                />
+                <path
+                  d="M118 22 C126 22, 134 34, 147 36 C162 38, 169 54, 182 59 C194 64, 196 79, 193 93 C190 109, 202 124, 210 146 C202 168, 190 183, 193 199 C196 213, 194 228, 182 233 C169 238, 162 254, 147 256 C134 258, 126 270, 118 270 C110 270, 102 258, 89 256 C74 254, 67 238, 54 233 C42 228, 40 213, 43 199 C46 183, 34 168, 26 146 C34 124, 46 109, 43 93 C40 79, 42 64, 54 59 C67 54, 74 38, 89 36 C102 34, 110 22, 118 22 Z"
+                  stroke="url(#rgBorderL)"
+                  stroke-width="1.2"
+                  stroke-dasharray="2 0"
+                  opacity="0.72"
+                />
+                <!-- Delicate top & bottom leaf sprigs -->
+                <g fill="#b59485" opacity="0.88">
+                  <path
+                    d="M118 108 C115 99, 115 92, 118 85 C121 92, 121 99, 118 108 Z"
+                  />
+                  <path
+                    d="M114 104 C106 100, 102 95, 99 90 C106 92, 112 97, 114 104 Z"
+                  />
+                  <path
+                    d="M122 104 C130 100, 134 95, 137 90 C130 92, 124 97, 122 104 Z"
+                  />
+                  <line
+                    x1="88"
+                    y1="115"
+                    x2="148"
+                    y2="115"
+                    stroke="#c8a898"
+                    stroke-width="0.9"
+                  />
+                  <line
+                    x1="88"
+                    y1="177"
+                    x2="148"
+                    y2="177"
+                    stroke="#c8a898"
+                    stroke-width="0.9"
+                  />
+                  <path
+                    d="M118 184 C115 193, 115 200, 118 207 C121 200, 121 193, 118 184 Z"
+                  />
+                  <path
+                    d="M114 188 C106 192, 102 197, 99 202 C106 200, 112 195, 114 188 Z"
+                  />
+                  <path
+                    d="M122 188 C130 192, 134 197, 137 202 C130 200, 124 195, 122 188 Z"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="door-panel door-right">
+            <img class="door-art" src="assets/cover_sage_panel.jpg" alt="" />
+            <span class="door-seam"></span>
+            <div class="plaque-half" aria-hidden="true">
+              <svg
+                class="plaque-svg"
+                viewBox="0 0 236 292"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="plaqueGradR" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fbf3f5" />
+                    <stop offset="100%" stop-color="#f2e1e4" />
+                  </linearGradient>
+                  <linearGradient id="rgBorderR" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#e8b79e" />
+                    <stop offset="50%" stop-color="#c98566" />
+                    <stop offset="100%" stop-color="#e3a98d" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M118 8 C128 8, 138 22, 152 24 C170 27, 178 46, 194 52 C209 58, 211 76, 208 92 C205 110, 218 124, 226 146 C218 168, 205 182, 208 200 C211 216, 209 234, 194 240 C178 246, 170 265, 152 268 C138 270, 128 284, 118 284 C108 284, 98 270, 84 268 C66 265, 58 246, 42 240 C27 234, 25 216, 28 200 C31 182, 18 168, 10 146 C18 124, 31 110, 28 92 C25 76, 27 58, 42 52 C58 46, 66 27, 84 24 C98 22, 108 8, 118 8 Z"
+                  fill="url(#plaqueGradR)"
+                  stroke="url(#rgBorderR)"
+                  stroke-width="2.6"
+                />
+                <path
+                  d="M118 22 C126 22, 134 34, 147 36 C162 38, 169 54, 182 59 C194 64, 196 79, 193 93 C190 109, 202 124, 210 146 C202 168, 190 183, 193 199 C196 213, 194 228, 182 233 C169 238, 162 254, 147 256 C134 258, 126 270, 118 270 C110 270, 102 258, 89 256 C74 254, 67 238, 54 233 C42 228, 40 213, 43 199 C46 183, 34 168, 26 146 C34 124, 46 109, 43 93 C40 79, 42 64, 54 59 C67 54, 74 38, 89 36 C102 34, 110 22, 118 22 Z"
+                  stroke="url(#rgBorderR)"
+                  stroke-width="1.2"
+                  opacity="0.72"
+                />
+                <g fill="#b59485" opacity="0.88">
+                  <path
+                    d="M118 108 C115 99, 115 92, 118 85 C121 92, 121 99, 118 108 Z"
+                  />
+                  <path
+                    d="M114 104 C106 100, 102 95, 99 90 C106 92, 112 97, 114 104 Z"
+                  />
+                  <path
+                    d="M122 104 C130 100, 134 95, 137 90 C130 92, 124 97, 122 104 Z"
+                  />
+                  <line
+                    x1="88"
+                    y1="115"
+                    x2="148"
+                    y2="115"
+                    stroke="#c8a898"
+                    stroke-width="0.9"
+                  />
+                  <line
+                    x1="88"
+                    y1="177"
+                    x2="148"
+                    y2="177"
+                    stroke="#c8a898"
+                    stroke-width="0.9"
+                  />
+                  <path
+                    d="M118 184 C115 193, 115 200, 118 207 C121 200, 121 193, 118 184 Z"
+                  />
+                  <path
+                    d="M114 188 C106 192, 102 197, 99 202 C106 200, 112 195, 114 188 Z"
+                  />
+                  <path
+                    d="M122 188 C130 192, 134 197, 137 202 C130 200, 124 195, 122 188 Z"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <button
+            id="openTrigger"
+            class="open-trigger"
+            type="button"
+            aria-label="Tap to open wedding invitation"
+          >
+            <span class="tap-label">TAP TO OPEN</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shimmer / confetti overlay for Save the Date reveal -->
+    <canvas
+      id="confettiCanvas"
+      class="confetti-canvas"
+      aria-hidden="true"
+    ></canvas>
+
+    <!-- =======================================================
+         MAIN INVITATION SCROLL SHELL
+         ======================================================= -->
+    <main class="invite-shell">
+      <!-- HERO SECTION -->
+      <section class="hero" id="hero">
+        <!-- Layered vector blush-peach pleated curtains, scalloped valances & beaded rose-gold trim -->
+        <svg
+          class="hero-curtains-svg"
+          viewBox="0 0 520 760"
+          preserveAspectRatio="xMidYMin slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="drapeL" x1="0" y1="0" x2="1" y2="0.4">
+              <stop offset="0%" stop-color="#efc1b1" />
+              <stop offset="28%" stop-color="#fae2d9" />
+              <stop offset="56%" stop-color="#f2c8ba" />
+              <stop offset="82%" stop-color="#fceae3" />
+              <stop offset="100%" stop-color="#eac0b1" />
+            </linearGradient>
+            <linearGradient id="drapeR" x1="1" y1="0" x2="0" y2="0.4">
+              <stop offset="0%" stop-color="#efc1b1" />
+              <stop offset="28%" stop-color="#fae2d9" />
+              <stop offset="56%" stop-color="#f2c8ba" />
+              <stop offset="82%" stop-color="#fceae3" />
+              <stop offset="100%" stop-color="#eac0b1" />
+            </linearGradient>
+            <linearGradient id="swagG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f2c4b4" />
+              <stop offset="45%" stop-color="#fae5dd" />
+              <stop offset="85%" stop-color="#efc2b3" />
+              <stop offset="100%" stop-color="#e7b6a6" />
+            </linearGradient>
+            <linearGradient id="beadGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f5d2b5" />
+              <stop offset="55%" stop-color="#d29267" />
+              <stop offset="100%" stop-color="#b5744a" />
+            </linearGradient>
+            <linearGradient id="urnStone" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#d8bfa9" />
+              <stop offset="45%" stop-color="#f5e7da" />
+              <stop offset="100%" stop-color="#c9ad96" />
+            </linearGradient>
+            <linearGradient id="cypressG" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#4e6b4f" />
+              <stop offset="50%" stop-color="#6d8c6a" />
+              <stop offset="100%" stop-color="#445f46" />
+            </linearGradient>
+          </defs>
+
+          <!-- Left tied-back pleated curtain panel -->
+          <path
+            d="M0 0 H195 C158 148, 108 265, 58 340 C98 415, 78 515, 0 585 Z"
+            fill="url(#drapeL)"
+          />
+          <path
+            d="M24 0 C18 120, 12 220, 26 328 C12 405, 8 475, 0 545"
+            stroke="#e4b2a1"
+            stroke-width="1.4"
+            opacity="0.55"
+          />
+          <path
+            d="M68 0 C54 128, 36 232, 38 332 C34 404, 24 468, 0 518"
+            stroke="#fff4ef"
+            stroke-width="2"
+            opacity="0.7"
+          />
+          <path
+            d="M112 0 C92 128, 66 235, 48 334 C56 400, 44 460, 0 495"
+            stroke="#deab99"
+            stroke-width="1.4"
+            opacity="0.5"
+          />
+          <path
+            d="M155 0 C128 128, 92 242, 54 338"
+            stroke="#fff2ec"
+            stroke-width="2"
+            opacity="0.65"
+          />
+          <!-- Left beaded inner border -->
+          <path
+            d="M195 0 C158 148, 108 265, 58 340 C98 415, 78 515, 0 585"
+            stroke="url(#beadGold)"
+            stroke-width="6"
+            stroke-dasharray="1 10"
+            stroke-linecap="round"
+          />
+          <!-- Left tieback band & tassel -->
+          <path
+            d="M0 326 Q34 342 62 338"
+            stroke="url(#beadGold)"
+            stroke-width="6"
+            stroke-linecap="round"
+          />
+          <circle cx="58" cy="340" r="7" fill="url(#beadGold)" />
+          <line
+            x1="58"
+            y1="346"
+            x2="58"
+            y2="394"
+            stroke="url(#beadGold)"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <path d="M51 394 Q58 430 65 394 Z" fill="url(#beadGold)" />
+
+          <!-- Right tied-back pleated curtain panel -->
+          <path
+            d="M520 0 H325 C362 148, 412 265, 462 340 C422 415, 442 515, 520 585 Z"
+            fill="url(#drapeR)"
+          />
+          <path
+            d="M496 0 C502 120, 508 220, 494 328 C508 405, 512 475, 520 545"
+            stroke="#e4b2a1"
+            stroke-width="1.4"
+            opacity="0.55"
+          />
+          <path
+            d="M452 0 C466 128, 484 232, 482 332 C486 404, 496 468, 520 518"
+            stroke="#fff4ef"
+            stroke-width="2"
+            opacity="0.7"
+          />
+          <path
+            d="M408 0 C428 128, 454 235, 472 334 C464 400, 476 460, 520 495"
+            stroke="#deab99"
+            stroke-width="1.4"
+            opacity="0.5"
+          />
+          <path
+            d="M365 0 C392 128, 428 242, 466 338"
+            stroke="#fff2ec"
+            stroke-width="2"
+            opacity="0.65"
+          />
+          <!-- Right beaded inner border -->
+          <path
+            d="M325 0 C362 148, 412 265, 462 340 C422 415, 442 515, 520 585"
+            stroke="url(#beadGold)"
+            stroke-width="6"
+            stroke-dasharray="1 10"
+            stroke-linecap="round"
+          />
+          <!-- Right tieback band & tassel -->
+          <path
+            d="M520 326 Q486 342 458 338"
+            stroke="url(#beadGold)"
+            stroke-width="6"
+            stroke-linecap="round"
+          />
+          <circle cx="462" cy="340" r="7" fill="url(#beadGold)" />
+          <line
+            x1="462"
+            y1="346"
+            x2="462"
+            y2="394"
+            stroke="url(#beadGold)"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <path d="M455 394 Q462 430 469 394 Z" fill="url(#beadGold)" />
+
+          <!-- Three top scalloped valance swags -->
+          <path d="M0 0 H182 Q91 96 0 28 Z" fill="url(#swagG)" />
+          <path d="M168 0 H352 Q260 112 168 0 Z" fill="url(#swagG)" />
+          <path d="M338 0 H520 V28 Q429 96 338 0 Z" fill="url(#swagG)" />
+          <!-- Inner drape folds on swags -->
+          <path
+            d="M18 0 Q91 66 164 0"
+            stroke="#e5b4a3"
+            stroke-width="1.2"
+            opacity="0.55"
+          />
+          <path
+            d="M192 0 Q260 76 328 0"
+            stroke="#e5b4a3"
+            stroke-width="1.2"
+            opacity="0.55"
+          />
+          <path
+            d="M356 0 Q429 66 502 0"
+            stroke="#e5b4a3"
+            stroke-width="1.2"
+            opacity="0.55"
+          />
+          <!-- Rose-gold pearl fringe on swags -->
+          <path
+            d="M0 28 Q91 96 182 0"
+            stroke="url(#beadGold)"
+            stroke-width="5.5"
+            stroke-dasharray="1 10"
+            stroke-linecap="round"
+          />
+          <path
+            d="M168 0 Q260 112 352 0"
+            stroke="url(#beadGold)"
+            stroke-width="5.5"
+            stroke-dasharray="1 10"
+            stroke-linecap="round"
+          />
+          <path
+            d="M338 0 Q429 96 520 28"
+            stroke="url(#beadGold)"
+            stroke-width="5.5"
+            stroke-dasharray="1 10"
+            stroke-linecap="round"
+          />
+
+          <!-- Slender forest-sage cypress silhouettes behind bottom urns -->
+          <g opacity="0.88">
+            <path
+              d="M22 760 C8 725, 10 660, 22 612 C34 660, 36 725, 22 760 Z"
+              fill="url(#cypressG)"
+            />
+            <path
+              d="M46 760 C34 732, 36 680, 46 642 C56 680, 58 732, 46 760 Z"
+              fill="#638061"
+              opacity="0.85"
+            />
+            <path
+              d="M498 760 C484 725, 486 660, 498 612 C510 660, 512 725, 498 760 Z"
+              fill="url(#cypressG)"
+            />
+            <path
+              d="M474 760 C462 732, 464 680, 474 642 C484 680, 486 732, 474 760 Z"
+              fill="#638061"
+              opacity="0.85"
+            />
+          </g>
+
+          <!-- Classical cream sandstone urns at bottom corners -->
+          <g>
+            <!-- Left urn -->
+            <ellipse cx="94" cy="702" rx="34" ry="8" fill="#dec5ae" />
+            <path
+              d="M62 702 C64 726, 78 738, 86 742 L86 752 H72 L70 760 H118 L116 752 H102 L102 742 C110 738, 124 726, 126 702 Z"
+              fill="url(#urnStone)"
+              stroke="#c7a991"
+              stroke-width="0.9"
+            />
+            <!-- Right urn -->
+            <ellipse cx="426" cy="702" rx="34" ry="8" fill="#dec5ae" />
+            <path
+              d="M394 702 C396 726, 410 738, 418 742 L418 752 H404 L402 760 H450 L448 752 H434 L434 742 C442 738, 456 726, 458 702 Z"
+              fill="url(#urnStone)"
+              stroke="#c7a991"
+              stroke-width="0.9"
+            />
+          </g>
+        </svg>
+
+        <!-- Real generated watercolor blush rose bouquets nestled on the urns -->
+        <img
+          class="hero-urn-roses left"
+          src="assets/floral_corner.jpg"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          class="hero-urn-roses right"
+          src="assets/floral_corner.jpg"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <div class="hero-content">
+          <!-- Minimalist sacred fine-line Lord Ganesh motif -->
+          <div class="ganesh-wrap" aria-label="Lord Ganesh emblem">
+            <svg
+              class="ganesh-svg"
+              viewBox="0 0 100 100"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              stroke="#786b5d"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <!-- Mukut (ornate crown) -->
+              <path
+                d="M50 10 C47 16, 45 20, 44 24 H56 C55 20, 53 16, 50 10 Z"
+              />
+              <path d="M39 28 Q50 20 61 28" />
+              <path d="M36 33 Q50 26 64 33" />
+              <circle cx="50" cy="7.5" r="1.4" fill="#786b5d" stroke="none" />
+              <!-- Tilak / sacred forehead mark -->
+              <path d="M47.5 39 Q50 42 52.5 39" stroke-width="1.2" />
+              <line x1="50" y1="35.5" x2="50" y2="41.5" stroke-width="1.15" />
+              <circle cx="50" cy="44" r="1.2" fill="#786b5d" stroke="none" />
+              <!-- Ears -->
+              <path d="M37 36 C25 36, 19 46, 22 57 C25 66, 33 67, 37 61" />
+              <path d="M63 36 C75 36, 81 46, 78 57 C75 66, 67 67, 63 61" />
+              <!-- Inner ear flourishes -->
+              <path
+                d="M32 43 C27 46, 26 53, 30 58"
+                stroke-width="1.1"
+                opacity="0.7"
+              />
+              <path
+                d="M68 43 C73 46, 74 53, 70 58"
+                stroke-width="1.1"
+                opacity="0.7"
+              />
+              <!-- Eyes -->
+              <path d="M40 46 Q43.5 48.5 46 47" stroke-width="1.3" />
+              <path d="M60 46 Q56.5 48.5 54 47" stroke-width="1.3" />
+              <!-- Head brow & curved trunk turning gracefully left -->
+              <path
+                d="M37 36 C37 50, 41 56, 44 63 C47 71, 43 79, 36 81 C31 82, 28 78, 30 74 C32 71, 36 73, 35 76"
+              />
+              <path
+                d="M63 36 C63 49, 59 56, 56 62 C52 70, 50 79, 43 84 C36 88, 28 86, 25 80"
+              />
+              <!-- Tusk & trunk accent -->
+              <path d="M56 59 L62 63" stroke-width="1.4" />
+              <!-- Decorative shoulder lotus curves -->
+              <path
+                d="M27 72 C22 76, 20 82, 22 87"
+                stroke-width="1.15"
+                opacity="0.65"
+              />
+              <path
+                d="M62 72 C68 75, 72 80, 72 86"
+                stroke-width="1.15"
+                opacity="0.65"
+              />
+              <path d="M34 91 Q50 86 66 91" stroke-width="1.15" opacity="0.6" />
+            </svg>
+          </div>
+          <p id="sanskritInvocation" class="sanskrit-invocation"></p>
+          <p id="heroQuote" class="hero-quote"></p>
+
+          <div class="wreath-stage">
+            <img
+              class="wreath-img"
+              src="assets/peacock_wreath.jpg"
+              alt=""
+              aria-hidden="true"
+            />
+            <div id="monogramMark" class="monogram-mark"></div>
+          </div>
+
+          <h1 id="heroCouple" class="hero-couple"></h1>
+
+          <div class="scroll-cue" aria-hidden="true">
+            <span>Scroll</span>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTINUOUS FLORAL VINE SCROLL BODY -->
+      <div class="floral-scroll-body">
+        <!-- Repeating left & right watercolor vines -->
+        <div class="vine-rail vine-left" aria-hidden="true"></div>
+        <div class="vine-rail vine-right" aria-hidden="true"></div>
+
+        <!-- Mirrored top & bottom watercolor floral corner bouquets -->
+        <img
+          class="corner-bouquet corner-tl"
+          src="assets/floral_corner.jpg"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          class="corner-bouquet corner-tr"
+          src="assets/floral_corner.jpg"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          class="corner-bouquet corner-bl"
+          src="assets/floral_corner.jpg"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          class="corner-bouquet corner-br"
+          src="assets/floral_corner.jpg"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <div class="scroll-inner">
+          <!-- Formal Family Invitation -->
+          <section class="invite-block reveal" id="invitation">
+            <p id="openingPoem" class="poem-italic"></p>
+            <div class="divider-line"><span class="heart">&#9829;</span></div>
+
+            <p id="heavenlyLabel" class="formal-line soft"></p>
+            <p
+              id="grandparents"
+              class="formal-line"
+              style="margin-top: -8px"
+            ></p>
+
+            <p id="hostsLine" class="formal-line" style="margin-top: 24px"></p>
+            <p
+              id="requestLine"
+              class="formal-line soft"
+              style="margin-top: -8px"
+            ></p>
+
+            <div id="partner1Name" class="couple-solo-name"></div>
+            <div class="divider-line" style="margin: 8px auto 12px">
+              <span class="amp">&amp;</span>
+            </div>
+            <div id="partner2Name" class="couple-solo-name"></div>
+            <p id="groomParentsLine" class="formal-line soft"></p>
+
+            <p
+              id="presenceNote"
+              class="formal-line"
+              style="margin-top: 24px"
+            ></p>
+            <div class="divider-line"><span class="heart">&#9829;</span></div>
+
+            <p id="welcomeLead" class="formal-line soft"></p>
+            <div id="welcomeCouple" class="welcome-couple-caps"></div>
+            <p id="welcomeClosing" class="formal-line soft"></p>
+          </section>
+
+          <!-- Save the Date — Interactive Scratch-Off Heart -->
+          <section class="save-date-section reveal" id="save-the-date">
+            <h2 class="section-script large">Save the Date</h2>
+
+            <div id="heartStage" class="heart-stage">
+              <!-- Revealed cream & gold-outlined heart underneath -->
+              <div class="heart-revealed">
+                <svg
+                  class="heart-outline-svg"
+                  viewBox="0 0 280 256"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M140 232 C140 232, 18 162, 18 82 C18 34, 62 14, 98 28 C118 36, 132 52, 140 66 C148 52, 162 36, 182 28 C218 14, 262 34, 262 82 C262 162, 140 232, 140 232 Z"
+                    fill="#faf4ec"
+                    stroke="#cbb596"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M140 222 C140 222, 26 156, 26 83 C26 42, 65 23, 96 36 C115 44, 131 59, 140 73 C149 59, 165 44, 184 36 C215 23, 254 42, 254 83 C254 156, 140 222, 140 222 Z"
+                    stroke="#dbc8ad"
+                    stroke-width="0.9"
+                    opacity="0.7"
+                  />
+                </svg>
+                <div class="reveal-text">
+                  <p id="revealWeekday" class="reveal-weekday"></p>
+                  <p id="revealDate" class="reveal-date"></p>
+                  <p id="revealMonth" class="reveal-month"></p>
+                </div>
+              </div>
+
+              <!-- Scratchable sage-green metallic foil canvas -->
+              <canvas
+                id="scratchCanvas"
+                class="scratch-canvas"
+                aria-label="Scratch the green heart to reveal the wedding date"
+              ></canvas>
+            </div>
+
+            <p id="scratchHint" class="scratch-hint">
+              Drag across the heart to reveal
+            </p>
+            <button id="tapRevealBtn" class="tap-reveal-btn" type="button">
+              or tap here to reveal
+            </button>
+          </section>
+
+          <!-- Live Countdown Timer -->
+          <section class="countdown-section reveal" id="countdown">
+            <h2 class="section-script">Counting Down to Forever</h2>
+            <div class="divider-line"><span class="heart">&#9829;</span></div>
+            <div class="countdown-grid" role="timer" aria-live="off">
+              <div class="count-tile">
+                <div id="cdDays" class="count-num">--</div>
+                <div class="count-label">Days</div>
+              </div>
+              <div class="count-tile">
+                <div id="cdHours" class="count-num">--</div>
+                <div class="count-label">Hours</div>
+              </div>
+              <div class="count-tile">
+                <div id="cdMinutes" class="count-num">--</div>
+                <div class="count-label">Minutes</div>
+              </div>
+              <div class="count-tile">
+                <div id="cdSeconds" class="count-num">--</div>
+                <div class="count-label">Seconds</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Schedule of Events -->
+          <section class="events-section" id="schedule">
+            <div class="events-header reveal">
+              <h2 class="section-script">
+                Wedding Celebrations &amp;<br />Schedule of Events
+              </h2>
+              <div class="divider-line" style="margin-bottom: 6px">
+                <span class="heart">&#9829;</span>
+              </div>
+            </div>
+            <div id="eventsList"></div>
+          </section>
+
+          <!-- Closing Compliments & Hashtag -->
+          <footer class="closing-section reveal" id="closing">
+            <div class="divider-line"><span class="heart">&#9829;</span></div>
+
+            <div class="closing-block">
+              <h2 id="complimentsHeading" class="closing-script"></h2>
+              <p id="complimentsLines" class="closing-lines"></p>
+            </div>
+
+            <div class="closing-block">
+              <h2 id="regardsHeading" class="closing-script"></h2>
+              <p id="regardsLines" class="closing-lines"></p>
+            </div>
+
+            <p id="finalNote" class="closing-italic"></p>
+            <p id="weddingHashtag" class="wedding-hashtag"></p>
+
+            <button id="replayBtn" class="replay-btn" type="button">
+              Replay Opening
+            </button>
+          </footer>
+        </div>
+      </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
