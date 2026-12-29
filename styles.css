@@ -1754,3 +1754,14 @@ body.locked .invite-glitter {
     right: -28px;
   }
 }
+
+/* Guest's name on the first screen */
+.guest-name {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 22px;
+  font-weight: 600;
+  color: #8f6e5f;
+  margin: 10px 0 4px;
+  overflow-wrap: anywhere;
+}

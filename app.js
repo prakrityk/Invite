@@ -710,3 +710,13 @@
   };
   sprinkle(document.body, "festive invite-glitter", 48, "spark dot", "", [3, 8], corners);
 })();
+/* ---------- Personal greeting from the link: index.html?to=Name ---------- */
+(function () {
+  const guest = (new URLSearchParams(location.search).get("to") || "").trim().slice(0, 60);
+  const quote = document.getElementById("heroQuote");
+  if (!guest || !quote) return; // no name in the link: invitation looks as usual
+  const line = document.createElement("p");
+  line.className = "guest-name";
+  line.textContent = "Dear " + guest + ",";
+  quote.before(line);
+})();
