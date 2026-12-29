@@ -197,6 +197,7 @@
 
     // Gentle chime on first tap if user hasn't explicitly muted
     playGentleChime();
+    startMusic();
     showerPetals();
 
     // Stage 1: Sage embossed double doors slide apart revealing blush curtains
@@ -357,7 +358,43 @@
     bar.forEach((f, i) => playNote(f, i * 0.35, 3.2, 0.018));
   }
 
+  /* Opening music: put your track at assets/opening_music.mp3 */
+  const music = new Audio("assets/opening_music.mp3");
+  music.loop = true;
+  music.preload = "auto";
+  let musicMissing = false;
+  music.addEventListener("error", () => (musicMissing = true));
+
+  function showPlaying(on) {
+    audioBtn.classList.toggle("playing", on);
+    audioBtn.setAttribute("aria-pressed", String(on));
+  }
+  music.addEventListener("play", () => showPlaying(true));
+  music.addEventListener("pause", () => showPlaying(false));
+
+  // Must run inside the tap itself, or phones block the sound
+  function startMusic() {
+    if (musicMissing) return;
+    music.volume = 0;
+    music.play().then(() => {
+      let v = 0;
+      const fade = setInterval(() => {
+        v = Math.min(0.6, v + 0.03);
+        music.volume = v;
+        if (v >= 0.6) clearInterval(fade);
+      }, 120);
+    }).catch(() => {});
+  }
+
   audioBtn.addEventListener("click", () => {
+    // With a music file, the button pauses and resumes it; otherwise it loops the chime
+    if (!musicMissing) {
+      if (music.paused) {
+        music.volume = 0.6;
+        music.play().catch(() => {});
+      } else music.pause();
+      return;
+    }
     ensureAudioCtx();
     isPlayingLoop = !isPlayingLoop;
     audioBtn.classList.toggle("playing", isPlayingLoop);

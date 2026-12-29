@@ -34,7 +34,7 @@ window.WEDDING_DATA = {
       "Late Mr. Man Bahadur Shahi, Late Mrs. Ishwori Shahi & the Late Mr. Kali Bahadur Shahi",
     hosts: " Mrs. Laxmi Shahi",
     requestLine:
-      "requests the pleasure of your company\nand blessings at the wedding ceremony\nof her daughter with \nMr. Kali Bahadur Shahi",
+  "requests the pleasure of your company\nand blessings at the wedding ceremony\nof her and Mr. Kali Bahadur Shahi’s\nbeloved daughter",
     groomParentsLine:
       "son of Mrs. Gita Hamal- Mrs. Rekha Hamal & Mr.Yagya Hamal",
     presenceNote:

@@ -1664,3 +1664,93 @@ body.locked .invite-glitter {
     display: none;
   }
 }
+/* ===== Plaque shadow: let it fade out instead of being cut into a rectangle ===== */
+.door-left .plaque-half {
+  clip-path: inset(-60px 50% -60px -60px);
+}
+.door-right .plaque-half {
+  clip-path: inset(-60px -60px -60px 50%);
+}
+.gatefold-layer,
+.open-trigger {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ===== Larger vines, blended with the corner bouquets ===== */
+.vine-rail,
+.corner-bouquet {
+  /* lifts the artwork's off-white paper to pure white so multiply hides its box */
+  filter: brightness(1.08) saturate(0.95);
+  opacity: 0.92;
+}
+.vine-rail {
+  top: 70px;
+  bottom: 70px;
+  width: 116px;
+  /* vines fade out as they reach the corner flowers */
+  -webkit-mask-image: linear-gradient(
+    transparent,
+    #000 120px,
+    #000 calc(100% - 120px),
+    transparent
+  );
+  mask-image: linear-gradient(
+    transparent,
+    #000 120px,
+    #000 calc(100% - 120px),
+    transparent
+  );
+}
+.vine-left {
+  left: -30px;
+}
+.vine-right {
+  right: -30px;
+}
+.corner-bouquet {
+  width: 180px;
+  height: 180px;
+}
+
+@media (max-width: 480px) {
+  .vine-rail {
+    width: 88px;
+  }
+  .vine-left {
+    left: -23px;
+  }
+  .vine-right {
+    right: -23px;
+  }
+  .corner-bouquet {
+    width: 146px;
+    height: 146px;
+  }
+}
+
+/* No flowers at the bottom of the curtains; white-page corners stay */
+.hero-urn-roses {
+  display: none;
+}
+
+/* Vines 10% larger */
+.vine-rail {
+  width: 128px;
+}
+.vine-left {
+  left: -35px;
+}
+.vine-right {
+  right: -35px;
+}
+@media (max-width: 480px) {
+  .vine-rail {
+    width: 97px;
+  }
+  .vine-left {
+    left: -28px;
+  }
+  .vine-right {
+    right: -28px;
+  }
+}
