@@ -34,9 +34,9 @@ window.WEDDING_DATA = {
       "Late Mr. Man Bahadur Shahi, Late Mrs. Ishwori Shahi & the Late Mr. Kali Bahadur Shahi",
     hosts: " Mrs. Laxmi Shahi",
     requestLine:
-      "requests the pleasure of your company\nand blessings at the wedding ceremony\nof her daughter with the late\nMr. Kali Bahadur Shahi",
+      "requests the pleasure of your company\nand blessings at the wedding ceremony\nof her daughter with \nMr. Kali Bahadur Shahi",
     groomParentsLine:
-      "son of Mrs. Gita Devi Hamal- Mrs. Bhagya Rekha Sen Hamal & the Late Mr.Yagya Bahadur Hamal",
+      "son of Mrs. Gita Hamal- Mrs. Rekha Hamal & Mr.Yagya Hamal",
     presenceNote:
       "Your presence will be the greatest\nblessing on this special day.",
     welcomeLead: "We are honored to welcome you to the\nWedding ceremony of",
@@ -97,8 +97,8 @@ window.WEDDING_DATA = {
     ],
     regardsHeading: "Warm Regards",
     regardsLines: [
-      "Garima Shahi, Ketan Shahi and Bhupesh Shahi (Siblings of the Bride)",
-      "Ayushma Hamal (Sister of the Groom)",
+      "Garima Shahi, Ketan Shahi and Bhupesh Shahi (Siblings of the Bride)"
+      
     ],
     finalNote: "Please honor us with your presence and blessings",
   },
